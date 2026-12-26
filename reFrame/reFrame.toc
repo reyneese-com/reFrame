@@ -1,0 +1,20 @@
+## Interface: 16001, 120100, 120105, 120107, 110007, 110100
+## Title: |cff7fd4ffre|rFrame
+## Notes: Photo mode for WoW (Retail & Forever): composition grids, camera controls, emote poses, clean captures, and shot logging.
+## Author: Reyneese
+## Version: 0.3.0
+## IconTexture: Interface\Icons\INV_Misc_Spyglass_03
+## SavedVariables: reFrameDB
+## Category: Miscellaneous
+## X-Category: Interface Enhancements
+
+Core.lua
+Camera.lua
+Overlay.lua
+Shot.lua
+Poses.lua
+Tips.lua
+UI.lua
+Minimap.lua
+PhotoMode.lua
+Slash.lua

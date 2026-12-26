@@ -1,0 +1,62 @@
+<Bindings>
+	<Binding name="REFRAME_TOGGLE" header="REFRAME" category="ADDONS">
+		reFrame:TogglePhotoMode()
+	</Binding>
+	<Binding name="REFRAME_SHOT" category="ADDONS">
+		reFrame:QuickShot()
+	</Binding>
+	<Binding name="REFRAME_BURST" category="ADDONS">
+		reFrame:Burst()
+	</Binding>
+	<Binding name="REFRAME_TIMER" category="ADDONS">
+		reFrame:CycleCountdown()
+	</Binding>
+	<Binding name="REFRAME_GRID" category="ADDONS">
+		reFrame:CycleOverlay()
+	</Binding>
+	<Binding name="REFRAME_HUD" category="ADDONS">
+		reFrame:ToggleHUD()
+	</Binding>
+	<Binding name="REFRAME_POSES" category="ADDONS">
+		reFrame:TogglePosePalette()
+	</Binding>
+	<Binding name="REFRAME_RADIAL" category="ADDONS">
+		reFrame:ToggleRadial()
+	</Binding>
+	<Binding name="REFRAME_ORBIT_LEFT" runOnUp="true" category="ADDONS">
+		reFrame:Orbit("left", keystate == "down")
+	</Binding>
+	<Binding name="REFRAME_ORBIT_RIGHT" runOnUp="true" category="ADDONS">
+		reFrame:Orbit("right", keystate == "down")
+	</Binding>
+	<Binding name="REFRAME_PITCH_UP" runOnUp="true" category="ADDONS">
+		reFrame:Pitch("up", keystate == "down")
+	</Binding>
+	<Binding name="REFRAME_PITCH_DOWN" runOnUp="true" category="ADDONS">
+		reFrame:Pitch("down", keystate == "down")
+	</Binding>
+	<Binding name="REFRAME_ZOOM_IN" runOnUp="true" category="ADDONS">
+		reFrame:Zoom("in", keystate == "down")
+	</Binding>
+	<Binding name="REFRAME_ZOOM_OUT" runOnUp="true" category="ADDONS">
+		reFrame:Zoom("out", keystate == "down")
+	</Binding>
+	<Binding name="REFRAME_PAN" category="ADDONS">
+		reFrame:TogglePan()
+	</Binding>
+	<Binding name="REFRAME_FOV_UP" category="ADDONS">
+		reFrame:FOVStep(5)
+	</Binding>
+	<Binding name="REFRAME_FOV_DOWN" category="ADDONS">
+		reFrame:FOVStep(-5)
+	</Binding>
+	<Binding name="REFRAME_PRESET1_LOAD" category="ADDONS">
+		reFrame:LoadPreset(1)
+	</Binding>
+	<Binding name="REFRAME_PRESET2_LOAD" category="ADDONS">
+		reFrame:LoadPreset(2)
+	</Binding>
+	<Binding name="REFRAME_PRESET3_LOAD" category="ADDONS">
+		reFrame:LoadPreset(3)
+	</Binding>
+</Bindings>
