@@ -4,7 +4,7 @@
 
 # reFrame
 
-![Version](https://img.shields.io/badge/version-0.3.0-7fd4ff)
+![Version](https://img.shields.io/badge/version-0.3.2-7fd4ff)
 ![WoW Retail](https://img.shields.io/badge/WoW_Retail-12.1.7_(120107)-blue)
 ![WoW Forever](https://img.shields.io/badge/WoW_Forever-1.60.1_(16001)-teal)
 ![License](https://img.shields.io/badge/license-MIT-green)

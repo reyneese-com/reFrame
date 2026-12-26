@@ -2,7 +2,7 @@
 local ADDON, ns = ...
 reFrame = ns
 ns.name = ADDON or "reFrame"
-ns.version = "0.3.1"
+ns.version = "0.3.2"
 
 BINDING_HEADER_REFRAME = "reFrame (photo mode)"
 BINDING_NAME_REFRAME_TOGGLE = "Toggle photo mode"
