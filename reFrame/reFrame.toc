@@ -2,7 +2,7 @@
 ## Title: |cff7fd4ffre|rFrame
 ## Notes: Photo mode for WoW (Retail & Forever): composition grids, camera controls, emote poses, clean captures, and shot logging.
 ## Author: Reyneese
-## Version: 0.3.0
+## Version: 0.3.1
 ## IconTexture: Interface\Icons\INV_Misc_Spyglass_03
 ## SavedVariables: reFrameDB
 ## Category: Miscellaneous
