@@ -8,6 +8,7 @@ ignore:
   - .gitignore
   - .luacheckrc
   - .pkgmeta
+  - assets
   - companion
   - dist
   - install-local.sh

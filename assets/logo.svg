@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <!-- Obsidian twilight backdrop -->
+    <radialGradient id="bg" cx="50%" cy="46%" r="68%">
+      <stop offset="0%" stop-color="#1b2a4a"/>
+      <stop offset="52%" stop-color="#0f172b"/>
+      <stop offset="100%" stop-color="#070b14"/>
+    </radialGradient>
+
+    <!-- Soft arcane cyan aura behind lens -->
+    <radialGradient id="aura" cx="50%" cy="50%" r="42%">
+      <stop offset="0%" stop-color="#7fd4ff" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#38bdf8" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#7fd4ff" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Outer warm-gold metallic gradient -->
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffe699"/>
+      <stop offset="45%" stop-color="#f5b041"/>
+      <stop offset="100%" stop-color="#b9770e"/>
+    </linearGradient>
+
+    <!-- Ice-cyan lens ring gradient -->
+    <linearGradient id="cyanRing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d6f3ff"/>
+      <stop offset="45%" stop-color="#7fd4ff"/>
+      <stop offset="100%" stop-color="#1d78b5"/>
+    </linearGradient>
+
+    <!-- Inner lens sky core -->
+    <radialGradient id="core" cx="46%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#e8f9ff"/>
+      <stop offset="22%" stop-color="#7fd4ff"/>
+      <stop offset="58%" stop-color="#16507d"/>
+      <stop offset="100%" stop-color="#091529"/>
+    </radialGradient>
+
+    <!-- Aperture blade fill -->
+    <linearGradient id="blade" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1f3459"/>
+      <stop offset="100%" stop-color="#0d172a"/>
+    </linearGradient>
+
+    <!-- Glow filter -->
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="18" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="lensClip">
+      <circle cx="512" cy="512" r="244"/>
+    </clipPath>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <circle cx="512" cy="512" r="440" fill="url(#aura)"/>
+
+  <!-- Subtle starry twilight dust -->
+  <g fill="#d6f3ff" opacity="0.55">
+    <circle cx="195" cy="240" r="2.5"/>
+    <circle cx="280" cy="170" r="1.8"/>
+    <circle cx="815" cy="220" r="2.8"/>
+    <circle cx="760" cy="165" r="1.6"/>
+    <circle cx="170" cy="740" r="2.2"/>
+    <circle cx="250" cy="830" r="1.7"/>
+    <circle cx="850" cy="760" r="2.5"/>
+    <circle cx="780" cy="845" r="1.8"/>
+    <circle cx="890" cy="480" r="1.5"/>
+    <circle cx="135" cy="520" r="1.7"/>
+  </g>
+  <g fill="#ffe699" opacity="0.45">
+    <circle cx="215" cy="340" r="1.8"/>
+    <circle cx="825" cy="345" r="2.0"/>
+    <circle cx="220" cy="690" r="1.9"/>
+    <circle cx="805" cy="660" r="1.7"/>
+  </g>
+
+  <!-- Faint Rule-of-Thirds grid lines inside viewfinder -->
+  <g stroke="#7fd4ff" stroke-width="2" opacity="0.14">
+    <line x1="364" y1="148" x2="364" y2="876"/>
+    <line x1="660" y1="148" x2="660" y2="876"/>
+    <line x1="148" y1="364" x2="876" y2="364"/>
+    <line x1="148" y1="660" x2="876" y2="660"/>
+  </g>
+
+  <!-- Outer delicate frame hairlines -->
+  <rect x="136" y="136" width="752" height="752" rx="44" fill="none" stroke="#7fd4ff" stroke-width="2" opacity="0.18"/>
+
+  <!-- Four bold gold viewfinder corner brackets -->
+  <g fill="none" stroke="url(#gold)" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)">
+    <!-- Top-left -->
+    <path d="M 136 300 L 136 176 Q 136 136 176 136 L 300 136"/>
+    <!-- Top-right -->
+    <path d="M 724 136 L 848 136 Q 888 136 888 176 L 888 300"/>
+    <!-- Bottom-left -->
+    <path d="M 136 724 L 136 848 Q 136 888 176 888 L 300 888"/>
+    <!-- Bottom-right -->
+    <path d="M 724 888 L 848 888 Q 888 888 888 848 L 888 724"/>
+  </g>
+
+  <!-- Subtle outer arcane compass ticks -->
+  <g fill="url(#gold)" opacity="0.9">
+    <polygon points="512,174 522,198 512,210 502,198"/>
+    <polygon points="512,850 522,826 512,814 502,826"/>
+    <polygon points="174,512 198,502 210,512 198,522"/>
+    <polygon points="850,512 826,502 814,512 826,522"/>
+  </g>
+
+  <!-- Outer brass spyglass ring -->
+  <circle cx="512" cy="512" r="286" fill="#09101f" stroke="url(#gold)" stroke-width="18"/>
+  <circle cx="512" cy="512" r="264" fill="none" stroke="url(#cyanRing)" stroke-width="10" filter="url(#glow)"/>
+  <circle cx="512" cy="512" r="244" fill="#0a162a"/>
+
+  <!-- Iris aperture blades clipped inside lens -->
+  <g clip-path="url(#lensClip)">
+    <rect x="260" y="260" width="504" height="504" fill="url(#core)"/>
+
+    <!-- 6 mathematically aligned tangential iris aperture blades -->
+    <g>
+      <path d="M 616.0,512.0 L 712.0,678.2 A 260.0,260.0 0 0 1 468.0,768.3 L 564.0,602.1 Z" fill="#1d3257" stroke="#7fd4ff" stroke-width="3.5" stroke-opacity="0.75"/>
+      <path d="M 564.0,602.1 L 468.0,768.3 A 260.0,260.0 0 0 1 268.1,602.1 L 460.0,602.1 Z" fill="#152643" stroke="#7fd4ff" stroke-width="3.5" stroke-opacity="0.75"/>
+      <path d="M 460.0,602.1 L 268.1,602.1 A 260.0,260.0 0 0 1 312.0,345.8 L 408.0,512.0 Z" fill="#1d3257" stroke="#7fd4ff" stroke-width="3.5" stroke-opacity="0.75"/>
+      <path d="M 408.0,512.0 L 312.0,345.8 A 260.0,260.0 0 0 1 556.0,255.7 L 460.0,421.9 Z" fill="#152643" stroke="#7fd4ff" stroke-width="3.5" stroke-opacity="0.75"/>
+      <path d="M 460.0,421.9 L 556.0,255.7 A 260.0,260.0 0 0 1 755.9,421.9 L 564.0,421.9 Z" fill="#1d3257" stroke="#7fd4ff" stroke-width="3.5" stroke-opacity="0.75"/>
+      <path d="M 564.0,421.9 L 755.9,421.9 A 260.0,260.0 0 0 1 712.0,678.2 L 616.0,512.0 Z" fill="#152643" stroke="#7fd4ff" stroke-width="3.5" stroke-opacity="0.75"/>
+    </g>
+
+    <!-- Glowing hexagonal aperture pupil rim -->
+    <polygon points="616.0,512.0 564.0,602.1 460.0,602.1 408.0,512.0 460.0,421.9 564.0,421.9"
+             fill="none" stroke="#9be0ff" stroke-width="5" filter="url(#softGlow)" opacity="0.9"/>
+
+    <!-- Center warm-star glint inside pupil -->
+    <g transform="translate(512,512)">
+      <path d="M 0,-42 Q 6,-6 42,0 Q 6,6 0,42 Q -6,6 -42,0 Q -6,-6 0,-42 Z"
+            fill="#fff6d6" opacity="0.92" filter="url(#glow)"/>
+      <circle r="11" fill="#ffffff"/>
+    </g>
+
+    <!-- Subtle optical glass reflection arc -->
+    <path d="M 332 420 A 210 210 0 0 1 560 300" fill="none" stroke="#ffffff" stroke-width="14"
+          stroke-linecap="round" opacity="0.16"/>
+    <circle cx="430" cy="402" r="14" fill="#d6f3ff" opacity="0.48"/>
+  </g>
+
+  <!-- Crisp inner metallic bevel -->
+  <circle cx="512" cy="512" r="244" fill="none" stroke="#0d172a" stroke-width="8"/>
+  <circle cx="512" cy="512" r="248" fill="none" stroke="#7fd4ff" stroke-width="2" opacity="0.55"/>
+</svg>

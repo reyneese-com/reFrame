@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo-curseforge-400.png" width="160" alt="reFrame logo" />
+</p>
+
 # reFrame
 
 ![Version](https://img.shields.io/badge/version-0.3.0-7fd4ff)
