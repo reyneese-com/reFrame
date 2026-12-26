@@ -1,0 +1,22 @@
+package-as: reFrame
+
+move-folders:
+  reFrame/reFrame: reFrame
+
+ignore:
+  - .github
+  - .gitignore
+  - .luacheckrc
+  - .pkgmeta
+  - companion
+  - dist
+  - install-local.sh
+  - outbox
+  - package.sh
+  - tests
+
+manual-changelog:
+  filename: README.md
+  markup-type: markdown
+
+enable-nolib-creation: no
