@@ -7,6 +7,9 @@
 ## SavedVariables: reFrameDB
 ## Category: Miscellaneous
 ## X-Category: Interface Enhancements
+## X-License: MIT
+## X-Website: https://reyneese.com
+## X-Curse-Project-ID: 1906348
 
 Core.lua
 Camera.lua
